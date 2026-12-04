@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Ammonia Monitoring System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="header-content">
+
+            <h1>AI-Based Ammonia Monitoring System</h1>
+
+            <p>Industrial Safety & Early Warning Dashboard</p>
+
+        </div>
+
+        <div class="connection">
+
+            <span id="connectionDot"></span>
+
+            <span id="connectionStatus">
+                Connecting...
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- OVERVIEW -->
+
+        <section class="overview">
+
+            <h2>System Overview</h2>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>MQ-135 Sensor Reading</h3>
+
+                    <h1 id="sensorValue">--</h1>
+
+                    <p>Raw Analog Value (0–4095)</p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>AI Analysis</h3>
+
+                    <h1 id="aiStatus">WAITING</h1>
+
+                    <p>Machine Learning Classification</p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Device Warning</h3>
+
+                    <h1 id="deviceWarning">--</h1>
+
+                    <p>ESP32 Indicator Status</p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Last Updated</h3>
+
+                    <h2 id="timestamp">--</h2>
+
+                    <p>RTC Date and Time</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SENSOR GRAPH -->
+
+        <section class="chart-section">
+
+            <h2>Live Sensor Monitoring</h2>
+
+            <p>Real-time MQ-135 sensor readings</p>
+
+            <div class="chart-container">
+
+                <canvas id="sensorChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+        <!-- SYSTEM INFORMATION -->
+
+        <section class="information">
+
+            <h2>System Information</h2>
+
+            <div class="info-box">
+
+                <p>
+                    <strong>Controller:</strong>
+                    ESP32
+                </p>
+
+                <p>
+                    <strong>Sensor:</strong>
+                    MQ-135
+                </p>
+
+                <p>
+                    <strong>Time Module:</strong>
+                    DS3231 RTC
+                </p>
+
+                <p>
+                    <strong>AI Algorithm:</strong>
+                    Isolation Forest
+                </p>
+
+                <p>
+                    <strong>Communication:</strong>
+                    Wi-Fi / HTTP
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ALERT INFORMATION -->
+
+        <section class="alert-section">
+
+            <h2>Monitoring Information</h2>
+
+            <div id="alertBox">
+
+                Waiting for sensor data...
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            AI-Based Ammonia Leakage Monitoring
+            and Early Warning System
+        </p>
+
+        <p>Hackathon Prototype | 4-Bit Crew</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
